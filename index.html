@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trytec · Un toque. Clientes que vuelven.</title>
+<meta name="description" content="Stickers y placas NFC para negocios en Perú: tarjeta de sellos en el celular de tu cliente, más reseñas en Google y cada visita registrada en tu panel. Cotiza gratis por WhatsApp.">
+<meta name="theme-color" content="#070D1F">
+<meta property="og:title" content="Trytec · Un toque. Clientes que vuelven.">
+<meta property="og:description" content="Fideliza, suma reseñas en Google y registra cada visita con un toque del celular.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://trytecpe.com/">
+<meta property="og:image" content="https://trytecpe.com/media/somos-trytec.jpg">
+<meta property="og:locale" content="es_PE">
+<link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/SpaceGrotesk.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2c-5.46 0-9.91 4.45-9.91 9.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91c0-2.65-1.03-5.14-2.9-7.01m-7.01 15.24c-1.48 0-2.93-.4-4.2-1.15l-.3-.18l-3.12.82l.83-3.04l-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24c2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c.02 4.54-3.68 8.23-8.22 8.23m4.52-6.16c-.25-.12-1.47-.72-1.690-.81c-.23-.08-.39-.12-.56.12c-.17.25-.64.81-.78.97c-.14.17-.29.19-.54.06c-.25-.12-1.05-.39-1.99-1.23c-.74-.66-1.23-1.47-1.38-1.72c-.14-.25-.02-.38.11-.51c.11-.11.25-.29.37-.43s.17-.25.25-.41c.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31c-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74c.59.26 1.05.41 1.41.52c.59.19 1.13.16 1.56.1c.48-.07 1.47-.6 1.67-1.18c.21-.58.21-1.07.14-1.18s-.22-.16-.47-.28"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M20.4086 9.35258C22.5305 10.5065 22.5305 13.4935 20.4086 14.6474L7.59662 21.6145C5.53435 22.736 3 21.2763 3 18.9671L3 5.0329C3 2.72368 5.53435 1.26402 7.59661 2.38548L20.4086 9.35258Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12ZM16.0303 8.96967C16.3232 9.26256 16.3232 9.73744 16.0303 10.0303L11.0303 15.0303C10.7374 15.3232 10.2626 15.3232 9.96967 15.0303L7.96967 13.0303C7.67678 12.7374 7.67678 12.2626 7.96967 11.9697C8.26256 11.6768 8.73744 11.6768 9.03033 11.9697L10.5 13.4393L14.9697 8.96967C15.2626 8.67678 15.7374 8.67678 16.0303 8.96967Z" clip-rule="evenodd"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path fill="currentColor" d="M16.18 18.75c-.14 1.18-.38 1.92-.94 2.44c-.86.81-2.2.81-4.86.81h-.77c-2.66 0-3.99 0-4.86-.81c-.56-.52-.79-1.26-.94-2.440h12.37ZM12.72 7c2 0 3 0 3.6.63c.16.17.28.38.35.62H17c2.53 0 4.75 1.81 4.75 4.25s-2.22 4.25-4.75 4.25h-.65l-.03.5H3.68l-.06-.85l-.34-5.13c-.13-2-.2-3 .39-3.63C4.27 7 5.27 7 7.28 7h5.44Zm4.08 2.75c-.01.43-.05.93-.09 1.52l-.27 3.98H17c1.89 0 3.25-1.32 3.25-2.75S18.89 9.75 17 9.75h-.2Z"/></symbol>
+  <symbol id="i-signal" viewBox="0 0 24 24"><path fill="currentColor" d="M2 17h3v4H2zm5-4h3v8H7zm5-4h3v12h-3zm5-5h3v17h-3z"/></symbol>
+  <symbol id="sticker" viewBox="0 0 120 120">
+    <defs><path id="arc" d="M24 60 A36 36 0 0 0 96 60"/></defs>
+    <circle cx="60" cy="63" r="57" fill="#030817"/>
+    <circle cx="60" cy="60" r="56" fill="#0B1530" stroke="#C5F23D" stroke-width="3.2"/>
+    <circle cx="60" cy="60" r="46" fill="none" stroke="#2a3d75" stroke-width="1.2" stroke-dasharray="3 3.5"/>
+    <g transform="translate(43 30) scale(.53)">
+      <rect width="64" height="64" rx="17" fill="#2E5BFF"/>
+      <path d="M20 31 A13 13 0 0 1 33 44" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M20 20 A24 24 0 0 1 44 44" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/>
+      <circle cx="21" cy="43" r="5.5" fill="#C5F23D"/>
+    </g>
+    <text font-family="Space Grotesk, sans-serif" font-size="8.4" font-weight="600" letter-spacing="1.4" fill="#E6EAF5"><textPath href="#arc" startOffset="50%" text-anchor="middle">ACERCA TU CELULAR</textPath></text>
+    <path d="M18 34 A50 50 0 0 1 52 11" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#" aria-label="Trytec, inicio"><img src="img/simbolo.svg" alt="" width="30" height="30"><span>trytec</span></a>
+  <nav aria-label="Principal">
+    <a href="#soluciones">Soluciones</a>
+    <a href="#sticker">El sticker</a>
+    <a href="#como-empezar">Cómo empezar</a>
+    <a href="#planes">Planes</a>
+    <a href="#preguntas">Preguntas</a>
+  </nav>
+  <a class="pill pill-light pill-sm" href="https://wa.me/51941677501?text=Hola%20Trytec%2C%20quiero%20cotizar%20para%20mi%20negocio" target="_blank" rel="noopener">Cotiza gratis</a>
+</header>
+
+<main id="contenido">
+
+<!-- ============ 1. PORTADA ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="sky" aria-hidden="true">
+    <div class="stars"></div>
+    <div class="planet"></div>
+    <div class="rise"><span class="ring"></span><span class="ring r2"></span><span class="ring r3"></span><svg class="rise-sticker"><use href="#sticker"/></svg></div>
+    <div class="hero-phone"><div class="hp-screen"><span class="hp-island"></span><span class="hp-check"><svg class="ico"><use href="#i-check"/></svg></span><b>+1 sello</b><small>Café del Barrio</small><span class="hp-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="hp-new"></i><i></i></span></div></div>
+    <div class="shock"><i></i><i></i><i></i></div>
+    <div class="flash"></div>
+  </div>
+  <div class="hero-copy">
+    <p class="hero-hint" aria-hidden="true"><span></span>Baja y acerca el celular</p>
+    <h1 id="hero-title" class="display split">Un toque.<br>Clientes que <em>vuelven</em>.</h1>
+    <p class="lede">Stickers NFC para tu negocio. Tu cliente acerca su celular, suma sellos, deja su reseña y queda registrado.</p>
+    <div class="cta-row">
+      <a class="pill pill-light" href="https://wa.me/51941677501?text=Hola%20Trytec%2C%20quiero%20cotizar%20para%20mi%20negocio" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Cotiza gratis</a>
+      <a class="pill pill-ghost" href="#planes">Ver planes</a>
+    </div>
+  </div>
+  <p class="hero-after" aria-hidden="true">Así de fácil.<br><em>Un toque, un sello.</em></p>
+  <div class="made-for">
+    <p>Hecho para</p>
+    <div class="marquee"><div class="marquee-track">
+      <ul><li>Cafeterías</li><li>Restaurantes</li><li>Pollerías</li><li>Panaderías</li><li>Heladerías</li><li>Juguerías</li><li>Barberías</li><li>Chifas</li></ul>
+      <ul aria-hidden="true"><li>Cafeterías</li><li>Restaurantes</li><li>Pollerías</li><li>Panaderías</li><li>Heladerías</li><li>Juguerías</li><li>Barberías</li><li>Chifas</li></ul>
+    </div></div>
+  </div>
+</section>
+
+<!-- ============ 2. PARA QUIÉN ============ -->
+<section class="intro" aria-labelledby="intro-title">
+  <div class="intro-copy">
+    <h2 id="intro-title" class="h2 split">Para negocios que quieren clientes fieles</h2>
+    <ul class="facts">
+      <li><b>1</b><span>toque para<br>sumar un sello</span></li>
+      <li><b>0</b><span>apps que<br>descargar</span></li>
+      <li><b>2</b><span>formas de sumar:<br>NFC o código QR</span></li>
+    </ul>
+    <p class="wallets">Funciona en iPhone y Android · Con QR si no tiene NFC</p>
+    <a class="pill pill-light pill-sm" href="#soluciones">Ver soluciones</a>
+  </div>
+
+  <div class="phones" aria-label="Ejemplo: la tarjeta de sellos en el celular del cliente se llena con cada toque">
+    <div class="phone phone-back" aria-hidden="true">
+      <div class="phone-screen">
+        <div class="status"><span>9:41</span><span class="island"></span><svg class="ico"><use href="#i-signal"/></svg></div>
+        <div class="rv">
+          <p class="rv-q">¿Qué tal te atendimos?</p>
+          <p class="rv-biz">Café del Barrio · Reseña en Google</p>
+          <div class="rv-stars"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="rv-text"><span class="rv-typing">Riquísimo el café y muy buena atención</span></div>
+          <span class="rv-btn">Publicar reseña</span>
+        </div>
+      </div>
+    </div>
+    <div class="phone phone-front" aria-hidden="true">
+      <div class="phone-screen">
+        <div class="ripple"></div><div class="ripple r2"></div>
+        <div class="status"><span>9:41</span><span class="island"></span><svg class="ico"><use href="#i-signal"/></svg></div>
+        <div class="toast" id="toast"><svg class="ico"><use href="#i-check"/></svg><span id="toast-text">¡Sumaste 1 sello!</span></div>
+        <div class="loyal">
+          <div class="loyal-head">
+            <span class="biz-logo"><svg class="ico"><use href="#i-cup"/></svg></span>
+            <span class="biz-name">Café del Barrio</span>
+            <span class="count"><small>SELLOS</small> <b id="count">5/8</b></span>
+          </div>
+          <div class="stamps" id="stamps"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="loyal-foot">
+            <div><small>CLIENTE</small><span>Rosa Martínez</span></div>
+            <div class="r"><small>PREMIO</small><span id="left">Te faltan 3</span></div>
+          </div>
+          <div class="loyal-brand"><img src="img/simbolo.svg" alt="" width="18" height="18"> trytec</div>
+        </div>
+        <div class="screen-list">
+          <p class="sl-title">Tus visitas</p>
+          <ul>
+            <li><span>Hoy</span><b>+1 sello</b></li>
+            <li><span>Hace 6 días</span><b>+1 sello</b></li>
+            <li><span>Hace 2 semanas</span><b>Bienvenida</b></li>
+          </ul>
+        </div>
+      </div>
+      <svg class="touch-sticker" aria-hidden="true"><use href="#sticker"/></svg>
+    </div>
+    <p class="note">Pantallas de ejemplo</p>
+  </div>
+</section>
+
+<!-- ============ 3. DECLARACIÓN ============ -->
+<section class="statement" aria-labelledby="statement-title">
+  <div class="orb" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2 id="statement-title" class="h1 split">Tu cliente vino.<br>Haz que <em>vuelva</em>.</h2>
+  <p class="statement-sub">La tarjeta de cartón se pierde. Los clientes felices casi nunca dejan su reseña. Y no sabes quién vuelve. Trytec lo resuelve con un toque.</p>
+  <div class="notif" aria-hidden="true">
+    <span class="notif-ico"><img src="img/simbolo.svg" alt="" width="22" height="22"></span>
+    <span class="notif-body"><b>Café del Barrio</b><small>Rosa M. · Ahora</small></span>
+    <span class="notif-val">+1 sello<small>6 de 8</small></span>
+  </div>
+</section>
+
+<div class="light">
+
+<!-- ============ 4. SOLUCIONES ============ -->
+<section class="solutions" id="soluciones" aria-labelledby="sol-title">
+  <header class="sec-head">
+    <h2 id="sol-title" class="h2 split">Tres soluciones.<br>Un solo gesto.</h2>
+    <p>Un sticker en tu mesa o en tu caja hace las tres cosas.</p>
+  </header>
+
+  <article class="card card-dark card-wide sol-loyal stack">
+    <div class="card-copy">
+      <h3 class="h3">Fidelizar</h3>
+      <p class="big-line">Su tarjeta de sellos, en su celular.</p>
+      <p>En cada visita, tu cliente acerca su celular y suma un sello. Cuando completa la tarjeta, se lleva su premio. Tú eliges el premio y cuántos sellos pide.</p>
+      <a class="pill pill-light pill-sm" href="https://wa.me/51941677501?text=Hola%20Trytec%2C%20quiero%20la%20tarjeta%20de%20sellos" target="_blank" rel="noopener">La quiero</a>
+    </div>
+    <div class="bars" aria-hidden="true">
+      <p class="bars-num"><b id="bars-n">8</b>/8 <small>sellos</small></p>
+      <div class="bars-row">
+        <i style="--h:22%"></i><i style="--h:31%"></i><i style="--h:40%"></i><i style="--h:49%"></i><i style="--h:58%"></i><i style="--h:67%"></i><i style="--h:76%"></i><i class="prize" style="--h:88%"><span>Premio</span></i>
+      </div>
+    </div>
+  </article>
+
+  <div class="card-pair stack">
+    <article class="card card-white sol-review">
+      <div class="card-copy">
+        <h3 class="h3">Reseñas en Google</h3>
+        <p>Pon un sticker o una placa en la mesa. Tu cliente acerca su celular y llega directo a dejar su reseña en Google, sin buscar tu negocio.</p>
+      </div>
+      <div class="review-stars" aria-hidden="true">
+        <div class="rs-row"><i></i><i></i><i></i><i></i><i></i></div>
+        <p>Más reseñas, sin tener que pedirlas.</p>
+      </div>
+    </article>
+
+    <article class="card card-dark sol-video">
+      <video class="loop" muted loop playsinline preload="none" poster="media/toque-loop.jpg" aria-label="Tarjeta de sellos de vidrio que se llena con cada toque">
+        <source src="media/toque-loop.webm" type="video/webm">
+        <source src="media/toque-loop.mp4" type="video/mp4">
+      </video>
+      <p class="video-cap">Un toque. Un sello.</p>
+    </article>
+  </div>
+
+  <article class="card card-dark card-wide sol-panel stack">
+    <div class="card-copy center">
+      <h3 class="h3">Automatizar</h3>
+      <p class="big-line">Cada visita queda registrada.</p>
+      <p>En tu panel ves a tus clientes, cuántas veces vinieron, sus sellos y los premios que canjearon. Sin cuadernos ni Excel.</p>
+    </div>
+    <ul class="feed" aria-label="Ejemplo de visitas registradas">
+      <li><span class="fd-av">R</span><span class="fd-txt"><b>Rosa M.</b><small>Mesa 3 · hace 1 min</small></span><span class="fd-tag lima">+1 sello</span></li>
+      <li><span class="fd-av">C</span><span class="fd-txt"><b>Carlos P.</b><small>Caja · hace 4 min</small></span><span class="fd-tag">Dejó su reseña</span></li>
+      <li><span class="fd-av">A</span><span class="fd-txt"><b>Ana T.</b><small>Mostrador · hace 12 min</small></span><span class="fd-tag blue">Premio canjeado</span></li>
+      <li><span class="fd-av">L</span><span class="fd-txt"><b>Luis R.</b><small>Mesa 1 · hace 20 min</small></span><span class="fd-tag lima">Cliente nuevo</span></li>
+    </ul>
+    <p class="note">Ilustración de ejemplo</p>
+  </article>
+</section>
+
+</div>
+
+<!-- ============ 5. EL STICKER ============ -->
+<section class="spotlight" id="sticker" aria-labelledby="spot-title">
+  <h2 id="spot-title" class="h1 split">El sticker Trytec</h2>
+  <p class="spot-sub">Va en tu mesa, tu caja o tu mostrador. Tu cliente acerca su celular y listo.</p>
+  <div class="pedestal" aria-hidden="true">
+    <div class="spot-beam"></div>
+    <div class="flip">
+      <svg class="flip-face"><use href="#sticker"/></svg>
+      <div class="flip-back"><div class="qr"></div><span>o escanea el QR</span></div>
+    </div>
+    <div class="orbit"><span>+1 sello</span><span>Reseña</span><span>Visita</span></div>
+    <div class="spot-base"></div>
+  </div>
+  <ul class="specs">
+    <li>NFC y código QR</li>
+    <li>Para mesas, caja y mostrador</li>
+    <li>Tu tarjeta con tu logo</li>
+  </ul>
+</section>
+
+<div class="light">
+
+<!-- ============ 6. CÓMO EMPEZAR ============ -->
+<section class="start" id="como-empezar" aria-labelledby="start-title">
+  <header class="sec-head center">
+    <h2 id="start-title" class="h2 split">Empieza en tres pasos</h2>
+    <p>Cotizar no cuesta nada.</p>
+  </header>
+  <ol class="steps">
+    <svg class="steps-line" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true"><path d="M30 10 H970"/></svg>
+    <li class="step">
+      <span class="step-n">01</span>
+      <h3>Escríbenos</h3>
+      <p>Cuéntanos de tu negocio por WhatsApp y te cotizamos gratis.</p>
+    </li>
+    <li class="step">
+      <span class="step-n">02</span>
+      <h3>Armamos tu tarjeta</h3>
+      <p>Con tu logo, tus colores y el premio que elijas.</p>
+    </li>
+    <li class="step step-dark">
+      <span class="step-n">03</span>
+      <h3>Pegas tu sticker</h3>
+      <p>Y tus clientes suman sellos desde el primer día.</p>
+      <a class="pill pill-light pill-sm" href="#planes">Ver planes</a>
+    </li>
+  </ol>
+</section>
+
+<!-- ============ 7. VIDEO ============ -->
+<section class="film" id="video" aria-labelledby="film-title">
+  <div class="card card-dark film-card">
+    <div class="film-copy">
+      <span class="tag">Somos Trytec · 47 s</span>
+      <h2 id="film-title" class="h2 split">Hecho en Perú, para negocios peruanos</h2>
+      <p>Quiénes somos, el problema que resolvemos y nuestras tres soluciones. Dale play con sonido.</p>
+    </div>
+    <div class="film-player">
+      <video id="film" playsinline preload="none" poster="media/somos-trytec.jpg">
+        <source src="media/somos-trytec.mp4" type="video/mp4">
+        Tu navegador no puede mostrar este video.
+      </video>
+      <button class="film-play" type="button" aria-label="Reproducir video Somos Trytec"><svg class="ico"><use href="#i-play"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. PLANES ============ -->
+<section class="plans" id="planes" aria-labelledby="plans-title">
+  <header class="sec-head center">
+    <h2 id="plans-title" class="h2 split">Elige tu plan</h2>
+    <p>Sistema de fidelización con todo incluido.</p>
+  </header>
+  <ul class="plans-grid">
+    <li class="plan">
+      <h3>Plan Mensual</h3>
+      <p class="plan-price"><small>S/</small>140</p>
+      <ul class="plan-list">
+        <li><svg class="ico"><use href="#i-check"/></svg>Instalación</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Tecnología NFC (tus stickers)</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Sistema de fidelización por 1 mes</li>
+      </ul>
+      <a class="pill pill-dark pill-sm" href="https://wa.me/51941677501?text=Hola%20Trytec%2C%20quiero%20el%20plan%20Mensual%20(S%2F%20140)" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Lo quiero</a>
+    </li>
+    <li class="plan">
+      <h3>Plan Semestral</h3>
+      <p class="plan-price"><small>S/</small>320</p>
+      <ul class="plan-list">
+        <li><svg class="ico"><use href="#i-check"/></svg>Instalación</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Tecnología NFC (tus stickers)</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Sistema de fidelización por 6 meses</li>
+      </ul>
+      <a class="pill pill-dark pill-sm" href="https://wa.me/51941677501?text=Hola%20Trytec%2C%20quiero%20el%20plan%20Semestral%20(S%2F%20320)" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Lo quiero</a>
+    </li>
+    <li class="plan plan-dark">
+      <span class="plan-badge">El que más conviene</span>
+      <h3>Plan Anual</h3>
+      <p class="plan-price"><small>S/</small>550</p>
+      <ul class="plan-list">
+        <li><svg class="ico"><use href="#i-check"/></svg>Instalación</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Tecnología NFC (tus stickers)</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Sistema de fidelización por 12 meses</li>
+      </ul>
+      <a class="pill pill-light pill-sm" href="https://wa.me/51941677501?text=Hola%20Trytec%2C%20quiero%20el%20plan%20Anual%20(S%2F%20550)" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Lo quiero</a>
+    </li>
+  </ul>
+</section>
+
+<!-- ============ 8b. ATENCIÓN ============ -->
+<section class="support" aria-labelledby="support-title">
+  <div class="support-copy">
+    <h2 id="support-title" class="h2 split">Te atiende una persona, por WhatsApp</h2>
+    <p>Te explicamos todo, armamos tu tarjeta y te dejamos los stickers listos. Sin formularios.</p>
+    <a class="pill pill-dark pill-sm" href="https://wa.me/51941677501?text=Hola%20Trytec%2C%20quiero%20cotizar%20para%20mi%20negocio" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Escríbenos</a>
+  </div>
+  <div class="chat" aria-label="Ejemplo de conversación por WhatsApp">
+    <p class="bubble me">Hola, tengo una pollería en Surco. ¿Cómo funciona?</p>
+    <p class="bubble them">¡Hola! Armamos tu tarjeta de sellos con tu logo y te dejamos los stickers listos para tus mesas.</p>
+    <p class="bubble them">¿Qué premio te gustaría dar? Por ejemplo, ¼ de pollo gratis a los 8 sellos.</p>
+    <p class="bubble typing" aria-hidden="true"><i></i><i></i><i></i></p>
+    <p class="note">Ejemplo de conversación</p>
+  </div>
+</section>
+
+<!-- ============ 9. PREGUNTAS ============ -->
+<section class="faq" id="preguntas" aria-labelledby="faq-title">
+  <h2 id="faq-title" class="h2 split">Unas respuestas útiles</h2>
+  <div class="faq-list">
+    <details>
+      <summary>¿Mis clientes tienen que descargar una app?</summary>
+      <p>No. La tarjeta se abre en el navegador de su celular. Si quieren, la agregan a su pantalla de inicio y la abren como una app.</p>
+    </details>
+    <details>
+      <summary>¿Funciona con cualquier celular?</summary>
+      <p>Funciona con la mayoría de iPhone y Android que tienen NFC. Si un celular no lo tiene, puede escanear el código QR y listo.</p>
+    </details>
+    <details>
+      <summary>¿Cuánto cuesta?</summary>
+      <p>Depende de tu negocio y de cuántos stickers o placas necesitas. Escríbenos por WhatsApp y te cotizamos gratis.</p>
+    </details>
+    <details>
+      <summary>¿Necesito saber de tecnología?</summary>
+      <p>No. Nosotros lo dejamos todo listo. Tú solo pegas el sticker y revisas tu panel cuando quieras.</p>
+    </details>
+    <details>
+      <summary>¿Pueden hacer trampa con los sellos?</summary>
+      <p>Lo hacemos muy difícil. Cada cliente suma un sello por visita, tú decides cada cuántas horas puede sumar otro y, si pones tu horario, nadie suma con el local cerrado.</p>
+    </details>
+  </div>
+</section>
+
+</div>
+
+<!-- ============ 10. CIERRE ============ -->
+<section class="close" aria-labelledby="close-title">
+  <h2 id="close-title" class="h1 split">Tu próximo cliente fiel<br>está a <em>un toque</em></h2>
+  <p>Cuéntanos de tu negocio y te cotizamos gratis.</p>
+  <a class="pill pill-light" href="https://wa.me/51941677501?text=Hola%20Trytec%2C%20quiero%20cotizar%20para%20mi%20negocio" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Cotiza gratis por WhatsApp</a>
+  <div class="beam" aria-hidden="true"><span></span></div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <a class="brand" href="#" aria-label="Trytec, inicio"><img src="img/simbolo.svg" alt="" width="30" height="30"><span>trytec</span></a>
+    <p>Un toque. Clientes que vuelven.</p>
+  </div>
+  <nav class="foot-cols" aria-label="Pie de página">
+    <div><h3>Soluciones</h3><a href="#soluciones">Fidelizar</a><a href="#soluciones">Reseñas en Google</a><a href="#soluciones">Automatizar</a></div>
+    <div><h3>Trytec</h3><a href="#sticker">El sticker</a><a href="#como-empezar">Cómo empezar</a><a href="#planes">Planes</a><a href="#video">Video</a><a href="#preguntas">Preguntas</a></div>
+    <div><h3>Contacto</h3><a href="https://wa.me/51941677501" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+51941677501">+51 941 677 501</a><a href="https://instagram.com/trytec.pe" target="_blank" rel="noopener">Instagram @trytec.pe</a></div>
+  </nav>
+  <p class="foot-legal">© 2026 Trytec · Hecho en Perú</p>
+</footer>
+
+<a class="hud" href="https://wa.me/51941677501?text=Hola%20Trytec%2C%20complet%C3%A9%20la%20tarjeta%20de%20su%20web%20y%20quiero%20cotizar" target="_blank" rel="noopener" aria-label="Tarjeta de sellos de esta página. Escríbenos por WhatsApp">
+  <span class="hud-label"><b id="hud-n">0/8</b><small id="hud-msg">Sellos de tu visita</small></span>
+  <span class="hud-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+</a>
+<div class="cursor" aria-hidden="true"></div>
+<a class="wa-float" href="https://wa.me/51941677501?text=Hola%20Trytec%2C%20quiero%20cotizar%20para%20mi%20negocio" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg class="ico"><use href="#i-wa"/></svg><span>Cotiza gratis</span></a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
